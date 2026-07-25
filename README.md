@@ -7,3 +7,5 @@ for MC 1.21.11
 - [Bray's Better Banners](https://modrinth.com/datapack/brays-better-banners) by Braytonks - all Better Banners content
 - [More Banner Patterns](https://modrinth.com/datapack/more-banner-patterns) by Skottify - all More Banner Patterns content
 - [BACAP RUS Translate](https://modrinth.com/resourcepack/bacap-rus-translate) by SHTUKA & lialimoro - assets\minecraft\lang\ru_ru.json assets\minecraft\lang\base_language_file.json
+- [Portfolio](https://modrinth.com/datapack/portfolio) by Sheddmer & Yapetto - all Portfolio content
+- [Luki's Strongholds](https://modrinth.com/datapack/lukis-strongholds) by lukidonu - all Luki's Strongholds content
